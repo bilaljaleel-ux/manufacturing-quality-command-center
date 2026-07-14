@@ -1,0 +1,6 @@
+machine_id,machine_name,machine_type,install_date
+1,CNC-01,CNC Machining,2019-03-01
+2,CNC-02,CNC Machining,2021-07-15
+3,STAMP-01,Stamping,2018-01-10
+4,STAMP-02,Stamping,2022-05-20
+5,ASSY-01,Assembly,2020-11-01

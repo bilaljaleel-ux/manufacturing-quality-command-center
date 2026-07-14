@@ -1,0 +1,7 @@
+part_id,part_name,part_category,target_dimension_mm,tolerance_mm
+1,Drive Shaft,Machined,45.0,0.05
+2,Mounting Bracket,Stamped,12.5,0.1
+3,Housing Cover,Stamped,8.0,0.08
+4,Gear Hub,Machined,30.0,0.04
+5,Suspension Arm,Stamped,15.0,0.12
+6,Bearing Sleeve,Machined,22.0,0.03

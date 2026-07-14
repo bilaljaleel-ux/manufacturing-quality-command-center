@@ -1,0 +1,6 @@
+defect_type_id,defect_type_name,defect_category
+1,Dimensional,Critical
+2,Surface,Minor
+3,Assembly,Major
+4,Material,Critical
+5,None,N/A
