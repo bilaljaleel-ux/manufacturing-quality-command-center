@@ -71,8 +71,13 @@ All 4 Tier 2 suppliers deliver on-time less than 50% of the time (46-50%), while
 ```
 
 ## Dashboard Preview
+<img width="2767" height="1600" alt="00_cover" src="https://github.com/user-attachments/assets/a132e8d7-43cd-415b-81bb-c4f3aac6dfb7" />
+<img width="2767" height="1600" alt="01_executive_overview" src="https://github.com/user-attachments/assets/e2c32d0f-c9eb-445d-b9b6-a274188549fd" />
+<img width="2767" height="1600" alt="02_quality_deep_dive" src="https://github.com/user-attachments/assets/2e4d84b4-791f-4db5-a5b8-04f4c70ebead" />
+<img width="2767" height="1600" alt="03_process_stability_spc" src="https://github.com/user-attachments/assets/48647640-a5f9-4c7a-91f6-21335f8831c7" />
+<img width="2767" height="1600" alt="04_supplier_scorecard" src="https://github.com/user-attachments/assets/62ebc0fa-fcf7-4bb5-bbbb-8b6949682942" />
 
-*(Add screenshots of your 4 Power BI pages here once exported)*
+
 
 ---
 
